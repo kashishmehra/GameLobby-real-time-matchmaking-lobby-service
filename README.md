@@ -1,13 +1,12 @@
 # GameLobby — Real-time Matchmaking & Lobby Service
 
 A production-style slice of an **online services backend** — the kind of system that powers
-matchmaking, lobbies, player stats and leaderboards in multiplayer games (think Rockstar Online
-Services). It demonstrates **Elo-based matchmaking**, **real-time lobbies over WebSockets**,
+matchmaking, lobbies, player stats and leaderboards in multiplayer games. It demonstrates **Elo-based matchmaking**, **real-time lobbies over WebSockets**,
 **player profiles & stats**, **game sessions**, **parties**, and **Redis-cached leaderboards** —
 plus the operational concerns a real service needs (metrics, rate limiting, webhooks, tests, CI,
 containers).
 
-> **Resume bullet:** *Built a real-time game matchmaking and lobby service using C#/.NET 8, SignalR,
+> ** *Built a real-time game matchmaking and lobby service using C#/.NET 8, SignalR,
 > and Redis, supporting concurrent player sessions, Elo-based + party-aware matchmaking, and
 > dynamic global/weekly leaderboards.*
 
